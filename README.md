@@ -1,1 +1,1 @@
-# nowgg.fun
+https://nowgg.fun/
